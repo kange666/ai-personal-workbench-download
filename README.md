@@ -1,16 +1,16 @@
-# 星枢 ASTRION V2.0.12
+# 星枢 ASTRION V2.1.0
 
 一个整合项目、知识、自动化和工作状态的个人数字空间。星枢在 Windows 本机连接 Codex、Git、本地项目、任务、测试、TAPD、Jenkins 和 Apifox，帮助你回答：今天完成了什么、现在正在做什么、哪里需要处理，以及哪些经验可以再次复用。
 
 ## 立即下载
 
-- [下载安装版（推荐）](https://github.com/kange666/ai-personal-workbench-download/releases/download/V2.0.12/AI-Personal-Workbench-V2.0.12-Installer.exe)
-- [下载便携版](https://github.com/kange666/ai-personal-workbench-download/releases/download/V2.0.12/AI-Personal-Workbench-V2.0.12-Portable.exe)
-- [查看 V2.0.12 Release 与 SHA-256](https://github.com/kange666/ai-personal-workbench-download/releases/tag/V2.0.12)
+- [下载安装版（推荐）](https://github.com/kange666/ai-personal-workbench-download/releases/download/V2.1.0/AI-Personal-Workbench-V2.1.0-Installer.exe)
+- [下载便携版](https://github.com/kange666/ai-personal-workbench-download/releases/download/V2.1.0/AI-Personal-Workbench-V2.1.0-Portable.exe)
+- [查看 V2.1.0 Release 与 SHA-256](https://github.com/kange666/ai-personal-workbench-download/releases/tag/V2.1.0)
 - [打开完整下载页](https://kange666.github.io/ai-personal-workbench-download/)
 - [查看源代码](https://github.com/kange666/ai-personal-workbench)
 
-V2.0.12 接口文档支持按模块同步 Apifox 项目，多模块中的同路径接口可分别查看和导出。工作台会记住每个项目上次打开的接口和目录；批量同步分别显示项目同步失败与本地列表读取错误，并减少重复读取。Jenkins 发布中心可在成功构建的记录中显示提取到的镜像版本。
+V2.1.0 将环境配置（如 `.env.development`）、二进制及生成文件改为提醒，不再因为文件类型阻止提交。手动和智能提交完整纳入所选已暂存文件，风险提示不增加确认步骤；这些文件内容仍不发送给 AI。保留部分暂存和提交范围校验，并自动重新生成旧的不完整提交建议。
 
 ## 核心工作流
 

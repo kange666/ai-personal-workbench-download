@@ -1,29 +1,29 @@
 {
-    "version":  "2.0.12",
-    "notes":  "接口文档支持按模块同步 Apifox 项目，多模块中的同路径接口可分别查看和导出。工作台会记住每个项目上次打开的接口和目录；批量同步分别显示项目同步失败与本地列表读取错误，并减少重复读取。Jenkins 发布中心可在成功构建的记录中显示提取到的镜像版本。",
-    "pub_date":  "2026-11-20T08:35:38Z",
-    "publishedAt":  "2026-11-20T08:35:38Z",
-    "releaseUrl":  "https://github.com/kange666/ai-personal-workbench-download/releases/tag/V2.0.12",
+    "version":  "2.1.0",
+    "notes":  "环境配置、二进制及生成文件改为提醒但允许提交；手动和智能提交完整纳入所选已暂存文件，不额外确认；这些文件内容不发送给 AI；保留部分暂存及提交范围校验，旧的不完整提交建议自动重新生成。",
+    "pub_date":  "2026-12-01T03:15:54Z",
+    "publishedAt":  "2026-12-01T03:15:54Z",
+    "releaseUrl":  "https://github.com/kange666/ai-personal-workbench-download/releases/tag/V2.1.0",
     "sourceUrl":  "https://github.com/kange666/ai-personal-workbench",
-    "sourceCommit":  "7b251224a283369d7b3fb99aec4783cc7c28bbdb",
+    "sourceCommit":  "ab91c2f144ca69429f1a4b0a9d7d96bc07a683e0",
     "installer":  {
-                      "name":  "AI-Personal-Workbench-V2.0.12-Installer.exe",
-                      "sizeBytes":  39747324,
+                      "name":  "AI-Personal-Workbench-V2.1.0-Installer.exe",
+                      "sizeBytes":  39750770,
                       "sizeText":  "37.91 MB",
-                      "sha256":  "E5579A992AE251A6284ABC891897C1650F337EE5C0DC9394E4D5BB93AD35EA5E",
-                      "url":  "https://github.com/kange666/ai-personal-workbench-download/releases/download/V2.0.12/AI-Personal-Workbench-V2.0.12-Installer.exe"
+                      "sha256":  "EF5A9B6EC8CDEF9F334A61E992EE7A0FA3EDD40E4DC836623252464814BCA0C6",
+                      "url":  "https://github.com/kange666/ai-personal-workbench-download/releases/download/V2.1.0/AI-Personal-Workbench-V2.1.0-Installer.exe"
                   },
     "portable":  {
-                     "name":  "AI-Personal-Workbench-V2.0.12-Portable.exe",
-                     "sizeBytes":  59511808,
-                     "sizeText":  "56.75 MB",
-                     "sha256":  "9D27594307E36277BAF0D0F2E8A66FBF412BEDE781F1B9DCE7D790AF547F93D4",
-                     "url":  "https://github.com/kange666/ai-personal-workbench-download/releases/download/V2.0.12/AI-Personal-Workbench-V2.0.12-Portable.exe"
+                     "name":  "AI-Personal-Workbench-V2.1.0-Portable.exe",
+                     "sizeBytes":  59530752,
+                     "sizeText":  "56.77 MB",
+                     "sha256":  "52F8C00CFB63A2354F9423D46DE1EE322B7F48AFF86D5D03BCB2FABA1A96656F",
+                     "url":  "https://github.com/kange666/ai-personal-workbench-download/releases/download/V2.1.0/AI-Personal-Workbench-V2.1.0-Portable.exe"
                  },
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVVhXNG5STXQ4d2hOaGpnTWhwTTZod0JFaUpIam54UnBsaFJZRHVXdkJRdUROb1doUWR0WVZ4OUU0VVdIY25rQ2hOR2huaGd5WTl1NEYyQitCRUl2RlBXdGw5cmcrQ1FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1MTYzNzM0CWZpbGU65pif5p6i5bel5L2c5Y+wXzIuMC4xMl94NjQtc2V0dXAuZXhlCjdkaGVackR2ME81OXB6bU5wbklVZ3pNbTZiZzNnREJhTWh6ZlZ0Umk2L0RWSWpPZzZWdGJCNXdlR1pyZHIyVkk2eUQxSW1keTJjMnNtVWhRdFRpOEJnPT0K",
-                                             "url":  "https://github.com/kange666/ai-personal-workbench-download/releases/download/V2.0.12/AI-Personal-Workbench-V2.0.12-Installer.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVVhXNG5STXQ4d2lpWU95cDEvTG1rM3JGNUJSYXJKN0FpQnFDOWRESUJydVJLQXZlRUlZSCs5dzFVRjNVbkVxZFQrc2dQY2JpQVNKTXFEa1o2MGFKaVBEWmR5elZCbUE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDk0OTQ5CWZpbGU65pif5p6i5bel5L2c5Y+wXzIuMS4wX3g2NC1zZXR1cC5leGUKRzlrZU8vL09VZnF2NTkxVktJQ3lLUFdMNE5EQ0xlZ1dud3RQcjZrQzRrZXBRekFRc0hyNmdqa0h5RkNyMEUrYVJlcElGaTd2NUtvTVU1QXc2ck9jREE9PQo=",
+                                             "url":  "https://github.com/kange666/ai-personal-workbench-download/releases/download/V2.1.0/AI-Personal-Workbench-V2.1.0-Installer.exe"
                                          }
                   }
 }
