@@ -1,29 +1,29 @@
 {
-    "version":  "2.1.0",
-    "notes":  "环境配置、二进制及生成文件改为提醒但允许提交；手动和智能提交完整纳入所选已暂存文件，不额外确认；这些文件内容不发送给 AI；保留部分暂存及提交范围校验，旧的不完整提交建议自动重新生成。",
-    "pub_date":  "2026-12-01T03:15:54Z",
-    "publishedAt":  "2026-12-01T03:15:54Z",
-    "releaseUrl":  "https://github.com/kange666/ai-personal-workbench-download/releases/tag/V2.1.0",
+    "version":  "3.0.0",
+    "notes":  "Git 支持只提交勾选的已暂存内容，保留部分暂存，推送失败可以单独重试。接口文档按 Apifox 原始编号核对，同路径接口分开保存，可按请求和响应字段搜索。升级后请先完整同步一次。新增项目工作空间、报告草稿与版本对比，修正用量和工时统计，改进 TAPD 归档、全局搜索和数据同步提示。",
+    "pub_date":  "2026-12-16T06:44:55Z",
+    "publishedAt":  "2026-12-16T06:44:55Z",
+    "releaseUrl":  "https://github.com/kange666/ai-personal-workbench-download/releases/tag/V3.0.0",
     "sourceUrl":  "https://github.com/kange666/ai-personal-workbench",
-    "sourceCommit":  "ab91c2f144ca69429f1a4b0a9d7d96bc07a683e0",
+    "sourceCommit":  "adfeb76599cdb3cd05c189300fce08db79a140a8",
     "installer":  {
-                      "name":  "AI-Personal-Workbench-V2.1.0-Installer.exe",
-                      "sizeBytes":  39750770,
-                      "sizeText":  "37.91 MB",
-                      "sha256":  "EF5A9B6EC8CDEF9F334A61E992EE7A0FA3EDD40E4DC836623252464814BCA0C6",
-                      "url":  "https://github.com/kange666/ai-personal-workbench-download/releases/download/V2.1.0/AI-Personal-Workbench-V2.1.0-Installer.exe"
+                      "name":  "AI-Personal-Workbench-V3.0.0-Installer.exe",
+                      "sizeBytes":  40151521,
+                      "sizeText":  "38.29 MB",
+                      "sha256":  "F17B017FD1A1E63B1AD4C9E33065053F2103DCA3F96CED9F6803216275CB43FE",
+                      "url":  "https://github.com/kange666/ai-personal-workbench-download/releases/download/V3.0.0/AI-Personal-Workbench-V3.0.0-Installer.exe"
                   },
     "portable":  {
-                     "name":  "AI-Personal-Workbench-V2.1.0-Portable.exe",
-                     "sizeBytes":  59530752,
-                     "sizeText":  "56.77 MB",
-                     "sha256":  "52F8C00CFB63A2354F9423D46DE1EE322B7F48AFF86D5D03BCB2FABA1A96656F",
-                     "url":  "https://github.com/kange666/ai-personal-workbench-download/releases/download/V2.1.0/AI-Personal-Workbench-V2.1.0-Portable.exe"
+                     "name":  "AI-Personal-Workbench-V3.0.0-Portable.exe",
+                     "sizeBytes":  61546496,
+                     "sizeText":  "58.70 MB",
+                     "sha256":  "399FB1022B62D799925DC39377776EBB819CB07EA7ED040FBBF3CF07A5164FC1",
+                     "url":  "https://github.com/kange666/ai-personal-workbench-download/releases/download/V3.0.0/AI-Personal-Workbench-V3.0.0-Portable.exe"
                  },
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVVhXNG5STXQ4d2lpWU95cDEvTG1rM3JGNUJSYXJKN0FpQnFDOWRESUJydVJLQXZlRUlZSCs5dzFVRjNVbkVxZFQrc2dQY2JpQVNKTXFEa1o2MGFKaVBEWmR5elZCbUE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDk0OTQ5CWZpbGU65pif5p6i5bel5L2c5Y+wXzIuMS4wX3g2NC1zZXR1cC5leGUKRzlrZU8vL09VZnF2NTkxVktJQ3lLUFdMNE5EQ0xlZ1dud3RQcjZrQzRrZXBRekFRc0hyNmdqa0h5RkNyMEUrYVJlcElGaTd2NUtvTVU1QXc2ck9jREE9PQo=",
-                                             "url":  "https://github.com/kange666/ai-personal-workbench-download/releases/download/V2.1.0/AI-Personal-Workbench-V2.1.0-Installer.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVVhXNG5STXQ4d3Y3dVM2UXpLRGVRWDM3MU0zWWYwQW1OSlNEWE5IUDNHd25XcjF0N2plam1QZnc3ZERPNlVERTIvNWZZMTkrcVIyVEJBUS96b1c5K2FDMmFOTktwTEFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDAzNDkxCWZpbGU65pif5p6i5bel5L2c5Y+wXzMuMC4wX3g2NC1zZXR1cC5leGUKQWw5eVJUT1l4eXZnd2FaSGVid3RjMUJZUEE5NEFmUThIeXZxWXllaXE0c3FBM3daMk1xV0gxKzV0QjcxZ1NrREQvNmRWNUowSnltdFNCcmZYREd3QUE9PQo=",
+                                             "url":  "https://github.com/kange666/ai-personal-workbench-download/releases/download/V3.0.0/AI-Personal-Workbench-V3.0.0-Installer.exe"
                                          }
                   }
 }
