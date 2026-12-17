@@ -1,29 +1,29 @@
 {
-    "version":  "3.0.1",
-    "notes":  "修复 Apifox 接口清单跨页重复导致同步中断的问题。按接口编号分批读取文档，保留同方法、同路径的不同定义，兼容清单中的完整网址。清单未核齐时保留本地缓存，单项目同步失败后可直接重试。调整接口文档筛选区布局，统一筛选控件和跨项目搜索开关的对齐方式。",
-    "pub_date":  "2026-12-17T08:02:28Z",
-    "publishedAt":  "2026-12-17T08:02:28Z",
-    "releaseUrl":  "https://github.com/kange666/ai-personal-workbench-download/releases/tag/V3.0.1",
-    "sourceUrl":  "https://github.com/kange666/ai-personal-workbench",
-    "sourceCommit":  "87b98641e91d81decfbb0a2df19897c982c23665",
-    "installer":  {
-                      "name":  "AI-Personal-Workbench-V3.0.1-Installer.exe",
-                      "sizeBytes":  40132966,
-                      "sizeText":  "38.27 MB",
-                      "sha256":  "C64FFA59EEDEE85ADA31015861E1D012FF8C0CD7E7964B3CBC2C000965FE3214",
-                      "url":  "https://github.com/kange666/ai-personal-workbench-download/releases/download/V3.0.1/AI-Personal-Workbench-V3.0.1-Installer.exe"
-                  },
-    "portable":  {
-                     "name":  "AI-Personal-Workbench-V3.0.1-Portable.exe",
-                     "sizeBytes":  61549568,
-                     "sizeText":  "58.70 MB",
-                     "sha256":  "ECB43BF823FCC35C974B40D94C5EDB43FBA9A0AA779452619BB765ED548982AE",
-                     "url":  "https://github.com/kange666/ai-personal-workbench-download/releases/download/V3.0.1/AI-Personal-Workbench-V3.0.1-Portable.exe"
-                 },
-    "platforms":  {
-                      "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVVhXNG5STXQ4d2kwakkrRms0bnVyWkZLbUNreEdFZXQzbFVTbit5S0VmYTJIb0R5VHBpM3NHVnBUS1lhYUxkT0FGa2NqbDdVdjI3SWY2NEZqK1B4emJ1NXlSREt5VGdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDk0NTQ1CWZpbGU65pif5p6i5bel5L2c5Y+wXzMuMC4xX3g2NC1zZXR1cC5leGUKMU9DaUdvS3JiK0xTU1VrQXY1M1BqZ2phUk9xd1VrYUNzS3J0c1FxeGhtNTZNVUIxMTdoN2wwbGhldm0wOGZGU1AzTUppc2QrQzZ6VHdpQTlXR005Q2c9PQo=",
-                                             "url":  "https://github.com/kange666/ai-personal-workbench-download/releases/download/V3.0.1/AI-Personal-Workbench-V3.0.1-Installer.exe"
-                                         }
-                  }
+  "version": "3.0.2",
+  "notes": "项目资产新增置顶卡片视图，每页最多展示四个项目，可查看运行状态、分支、工作区变化和最近提交，直接进入拉取、提交与推送确认。保留原有列表、筛选和 Git 操作，置顶状态即时同步。修复 Apifox 分页受限时的重复重试、同路径接口的备用导出识别和完整网址中的路径参数匹配。确认接口身份后以 Apifox 最新定义为准，无法确认时保留本地缓存。",
+  "pub_date": "2026-12-17T10:02:33Z",
+  "publishedAt": "2026-12-17T10:02:33Z",
+  "releaseUrl": "https://github.com/kange666/ai-personal-workbench-download/releases/tag/V3.0.2",
+  "sourceUrl": "https://github.com/kange666/ai-personal-workbench",
+  "sourceCommit": "da99d392c36f5ef3d0b1bcbc753f1a3989a6efd0",
+  "installer": {
+    "name": "AI-Personal-Workbench-V3.0.2-Installer.exe",
+    "sizeBytes": 40172404,
+    "sizeText": "38.31 MB",
+    "sha256": "ED7B59B47A55F6B685082BDDF6076E749845AA187D5F9ABEE804D5080E422E2A",
+    "url": "https://github.com/kange666/ai-personal-workbench-download/releases/download/V3.0.2/AI-Personal-Workbench-V3.0.2-Installer.exe"
+  },
+  "portable": {
+    "name": "AI-Personal-Workbench-V3.0.2-Portable.exe",
+    "sizeBytes": 61551616,
+    "sizeText": "58.70 MB",
+    "sha256": "AB573CE68ED47FB886E1A8864F2E8FF2B081694694C96C57A00DE64DD1B387CF",
+    "url": "https://github.com/kange666/ai-personal-workbench-download/releases/download/V3.0.2/AI-Personal-Workbench-V3.0.2-Portable.exe"
+  },
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVVhXNG5STXQ4d2xidmFTZ3h2NTY1OGR0SUZQek9MSEM1aG9GTTY4cjFmTTdicTFPVDZ1dStiSEhCTGhoSk02SGZ6VTRCUGwxR1J6L2J3RExrRWo5NjJJekhIR1RwS0FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTAxNzQ4CWZpbGU65pif5p6i5bel5L2c5Y+wXzMuMC4yX3g2NC1zZXR1cC5leGUKR1BaQThKV1ZKQnZWd1U4Nk9RMDVraHNqRkRJdUlJejA3K2VpVDVIRkYrWmMxdVpqdUUwTW5CT2VXc3FZTzJJYlpWMGhrait0elRUb2RYdnk1ZTFhRGc9PQo=",
+      "url": "https://github.com/kange666/ai-personal-workbench-download/releases/download/V3.0.2/AI-Personal-Workbench-V3.0.2-Installer.exe"
+    }
+  }
 }
