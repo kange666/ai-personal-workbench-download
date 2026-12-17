@@ -1,16 +1,16 @@
-# 星枢 ASTRION V3.0.0
+# 星枢 ASTRION V3.0.1
 
 一个整合项目、知识、自动化和工作状态的个人数字空间。星枢在 Windows 本机连接 Codex、Git、本地项目、任务、测试、TAPD、Jenkins 和 Apifox，帮助你回答：今天完成了什么、现在正在做什么、哪里需要处理，以及哪些经验可以再次复用。
 
 ## 立即下载
 
-- [下载安装版（推荐）](https://github.com/kange666/ai-personal-workbench-download/releases/download/V3.0.0/AI-Personal-Workbench-V3.0.0-Installer.exe)
-- [下载便携版](https://github.com/kange666/ai-personal-workbench-download/releases/download/V3.0.0/AI-Personal-Workbench-V3.0.0-Portable.exe)
-- [查看 V3.0.0 Release 与 SHA-256](https://github.com/kange666/ai-personal-workbench-download/releases/tag/V3.0.0)
+- [下载安装版（推荐）](https://github.com/kange666/ai-personal-workbench-download/releases/download/V3.0.1/AI-Personal-Workbench-V3.0.1-Installer.exe)
+- [下载便携版](https://github.com/kange666/ai-personal-workbench-download/releases/download/V3.0.1/AI-Personal-Workbench-V3.0.1-Portable.exe)
+- [查看 V3.0.1 Release 与 SHA-256](https://github.com/kange666/ai-personal-workbench-download/releases/tag/V3.0.1)
 - [打开完整下载页](https://kange666.github.io/ai-personal-workbench-download/)
 - [查看源代码](https://github.com/kange666/ai-personal-workbench)
 
-V3.0.0 支持只提交选中的已暂存内容，保留部分暂存，推送失败可单独重试。接口文档按原始编号区分同路径接口，支持搜索请求参数和响应字段。升级后请先完整同步一次。新增项目工作空间、报告草稿和版本对比，改进工时与 Token 统计、TAPD 归档和同步状态提示。
+V3.0.1 修复了 Apifox 清单分页重复导致的同步中断。接口按编号分批导出，同一路径下的不同定义可分别检索。接口文档中心的筛选控件和跨项目搜索开关已对齐。升级后，请在接口文档中心选择项目，点击「同步」重新获取完整文档。
 
 ## 核心工作流
 
